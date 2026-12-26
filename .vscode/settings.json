@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "C:/sisterna2tanques/tanque_arriba_tx"
+    "cmake.sourceDirectory": "C:/sisterna2tanques/tanque_arriba_tx",
+    "idf.currentSetup": "C:\\esp\\v6.0.1\\esp-idf"
 }
